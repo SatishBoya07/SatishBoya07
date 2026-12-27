@@ -1,6 +1,6 @@
 <p align="center"><img src="./title.svg" width="100%" alt="Boya Satish"/></p>
 <p align="center">
-<img src="./dp.png" width="32%" alt="Profile image"/>
+<img src="./dp.jpg" width="32%" alt="Profile image"/>
 <img src="./info.svg" width="62%" alt="About Satish"/>
 </p>
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; </p>
