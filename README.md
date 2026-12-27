@@ -5,24 +5,7 @@
 </p>
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; </p>
 
-## Hello there, fellow coder! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30"/> <img align="right" src="https://komarev.com/ghpvc/?username=SatishBoya07&style=for-the-badge&color=blue"/>
-
-> [!CAUTION]
-> 🔖 Congratulations, you found me!
-
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="170"/>
-
-> [!NOTE]
-> 🎓 B.Tech CSE at Vardhaman College of Engineering, Hyderabad (2023 – 2027)
-
-> [!IMPORTANT]
-> 💼 Internships: Data Analyst (Cognisoft), Machine Learning (Codeveda), Data Science (The Developers Arena)
-
-> [!WARNING]
-> 🚀 Focus: resilient, data-driven systems across AI, fintech and engineering
-
-> [!TIP]
-> 📗 Want to collaborate or have a question? I'd love to hear from you!
+<img src="./about.svg" width="100%" alt="About Satish: internships and focus"/>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/satish-boya-56365b379"><img src="https://img.shields.io/badge/LinkedIn-0177B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
@@ -42,9 +25,12 @@
 
 <img src="./projects.svg" width="100%" alt="Projects"/>
 
-- **Scholar Mind:** research paper recommendations using NLP and cosine similarity, with Python and React
+- **[Scholar Mind](https://github.com/SatishBoya07/Scholarmind07):** research paper recommendations using NLP and cosine similarity
 - **[DriveGuard AI](https://github.com/SatishBoya07/Driveguardai):** real-time drowsiness and distraction detection with OpenCV and MediaPipe
-- **AgriSaarthi:** AI chatbot guiding farmers on crops, soil health and irrigation
+- **[AgriSaarthi](https://github.com/SatishBoya07/agrisaarthi):** AI chatbot guiding farmers on crops, soil health and irrigation
+- **[HexaTrace](https://github.com/SatishBoya07/HexaTrace)**
+- **[Vernacular AI](https://github.com/SatishBoya07/vernacular-ai):** TypeScript project
+- **[VoiceShield](https://github.com/SatishBoya07/VoiceShield):** TypeScript and React project
 
 <img src="./achievements.svg" width="100%" alt="Achievements"/>
 
