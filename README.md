@@ -1,4 +1,8 @@
-<p align="center"><img src="./header.svg" width="100%" alt="Boya Satish"/></p>
+<p align="center"><img src="./title.svg" width="100%" alt="Boya Satish"/></p>
+<p align="center">
+<img src="./dp.png" width="32%" alt="Profile image"/>
+<img src="./info.svg" width="62%" alt="About Satish"/>
+</p>
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; </p>
 
 ## Hello there, fellow coder! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30"/> <img align="right" src="https://komarev.com/ghpvc/?username=SatishBoya07&style=for-the-badge&color=blue"/>
