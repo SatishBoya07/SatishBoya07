@@ -35,7 +35,7 @@
 <img src="./achievements.svg" width="100%" alt="Achievements"/>
 
 - 🏆 Winner, Product Expo Hackathon 2025
-- 🌟 Google Student Ambassador 2025: organised hackathons and workshops with 200–300+ participants
+- 🌟 Google Student Ambassador 2025: Team Lead and organised hackathons and workshops with 200–300+ participants
 - ☁️ Champion, Legend and Trooper milestones in Google Cloud Arcade
 - 💼 JPMorgan Software Engineering Job Simulation
 - 📜 Certifications: Deloitte Data Analytics, AWS Generative AI, AWS Data Engineer, Neo4j, NPTEL Java, Google Cloud, Cisco Networks, Great Learning C++
