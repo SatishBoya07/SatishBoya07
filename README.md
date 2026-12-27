@@ -1,9 +1,7 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:01102d,100:6eb9f2&height=180&section=header&text=Boya%20Satish&fontColor=ffffff&fontSize=50" width="100%"/>
-</p>
+<p align="center"><img src="./header.svg" width="100%" alt="Boya Satish"/></p>
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80"/> &nbsp; </p>
 
-## 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚌𝚘𝚍𝚎𝚛 />! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30"/> <img align="right" src="https://komarev.com/ghpvc/?username=SatishBoya07&style=for-the-badge&color=blue"/>
+## Hello there, fellow coder! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30"/> <img align="right" src="https://komarev.com/ghpvc/?username=SatishBoya07&style=for-the-badge&color=blue"/>
 
 > [!CAUTION]
 > 🔖 Congratulations, you found me!
@@ -28,9 +26,7 @@
 <a href="mailto:satishboya8074@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-<h3 align="center">【 Ｓｋｉｌｌｓ 】</h3>
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+<img src="./skills.svg" width="100%" alt="Skills"/>
 
 | **Languages** | **Web** | **ML / AI** | **Data & Cloud** | **Tools** |
 |:-:|:-:|:-:|:-:|:-:|
@@ -40,17 +36,13 @@
 | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square&logo=python&logoColor=white) | ![AWS IoT](https://img.shields.io/badge/AWS%20IoT-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 | ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | ![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white) |
 
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-<h3 align="center">【 Ｐｒｏｊｅｃｔｓ 】</h3>
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+<img src="./projects.svg" width="100%" alt="Projects"/>
 
 - **Scholar Mind:** research paper recommendations using NLP and cosine similarity, with Python and React
 - **[DriveGuard AI](https://github.com/SatishBoya07/Driveguardai):** real-time drowsiness and distraction detection with OpenCV and MediaPipe
 - **AgriSaarthi:** AI chatbot guiding farmers on crops, soil health and irrigation
 
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-<h3 align="center">【 Ａｃｈｉｅｖｅｍｅｎｔｓ 】</h3>
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+<img src="./achievements.svg" width="100%" alt="Achievements"/>
 
 - 🏆 Winner, Product Expo Hackathon 2025
 - 🌟 Google Student Ambassador 2025: organised hackathons and workshops with 200–300+ participants
@@ -58,14 +50,14 @@
 - 💼 JPMorgan Software Engineering Job Simulation
 - 📜 Certifications: Deloitte Data Analytics, AWS Generative AI, AWS Data Engineer, Neo4j, NPTEL Java, Google Cloud, Cisco Networks, Great Learning C++
 
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-<h3 align="center">【 Ｓｔａｔｓ 】</h3>
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
+<img src="./stats.svg" width="100%" alt="Stats"/>
 
 <p align="center">
 <img src="https://img.shields.io/github/followers/SatishBoya07?logo=github&labelColor=01102d&color=blue&style=for-the-badge"/><br/><br/>
 <img src="https://github-readme-stats.vercel.app/api?username=SatishBoya07&show_icons=true&rank_icon=github&theme=algolia"/>
 </p>
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatishBoya07&layout=compact&theme=algolia&card_width=500"/></p>
 
 <details open>
 <summary>📈 More Stats</summary>
